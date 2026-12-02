@@ -70,7 +70,6 @@ Per-sample details, including run accession, primers and S/C label, are in [`met
 | `Include` | Sample retained in the analysis (`Y`) |
 | `Sample_name_paper`, `Primer_name`, `5'-Primer_seq-3'` | Original sample name and primer information |
 
-> Note: the file is not UTF-8 encoded. In Python, read it with `pd.read_csv("metadata.csv", encoding="latin-1", skiprows=[1])`.
 
 ---
 
@@ -116,14 +115,7 @@ Feature tables are relative abundances of core taxa in the 308 rhizosphere sampl
 If you use this code or data, please cite:
 
 ```bibtex
-@article{pan_bretscher_suppressive_soils,
-  title   = {Common microbial signatures of soil suppressiveness to fungal root diseases},
-  author  = {Pan, Xinya and Bretscher, Kevin M. and Gomez-Exposito, Ruth and de Bruijn, Irene and
-             Postma, Joeke and Li, Xiaogang and Kwak, Youn-Sig and Raaijmakers, Jos M. and
-             Carrion, Victor J.},
-  journal = {TBA},
-  year    = {TBA},
-  doi     = {TBA}
+tba
 }
 ```
 
