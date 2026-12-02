@@ -70,7 +70,6 @@ Per-sample details, including run accession, primers and S/C label, are in [`met
 | `Include` | Sample retained in the analysis (`Y`) |
 | `Sample_name_paper`, `Primer_name`, `5'-Primer_seq-3'` | Original sample name and primer information |
 
-> Note: the file is not UTF-8 encoded. In Python, read it with `pd.read_csv("metadata.csv", encoding="latin-1", skiprows=[1])`.
 
 ---
 
