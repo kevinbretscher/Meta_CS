@@ -34,8 +34,8 @@ Key findings:
 | Study | Crop | Pathogen | Country | 16S region | Accession | Samples |
 |---|---|---|---|---|---|---:|
 | [Gómez Expósito et al., 2017](https://doi.org/10.18174/412539) | Sugar beet | *Rhizoctonia solani* AG2-2IIIB | Netherlands | V4 | provided by authors | 40 |
-| [Ossowicki et al., 2020](https://doi.org/10.1098/rspb.2019.2527) | Wheat | *Fusarium culmorum* | Netherlands | V3–V4 | ENA PRJEB34717 | 36 |
-| [Abreu et al., 2024](https://doi.org/10.1186/s40793-023-00529-2) | Wheat | *Bipolaris sorokiniana* | Netherlands | V4 | ENA PRJEB62483 | 24 |
+| [Ossowicki et al., 2020](https://doi.org/10.1098/rspb.2019.2527) | Wheat | *Fusarium culmorum* | Netherlands & Germany | V3–V4 | ENA PRJEB34717 | 36 |
+| [Abreu et al., 2024](https://doi.org/10.1186/s40793-023-00529-2) | Wheat | *Bipolaris sorokiniana* | Brazil | V4 | ENA PRJEB62483 | 24 |
 | [Yin et al., 2021](https://doi.org/10.1186/s40168-020-00997-5) | Wheat | *Rhizoctonia solani* AG8 | USA | V1–V3 | PRJNA578725 | 52 |
 | [Ding et al., 2021](https://doi.org/10.1007/s00284-020-02318-3) | Tobacco | *Fusarium* | China | V3–V4 | PRJNA603213 | 18 |
 | [Zhou et al., 2019](https://doi.org/10.1186/s12866-019-1531-6) | Banana | *F. oxysporum* f. sp. *cubense* | China | V3–V4 | PRJNA432446 | 18 |
